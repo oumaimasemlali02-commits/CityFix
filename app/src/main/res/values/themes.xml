@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Myapp" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Myapp" parent="Base.Theme.Myapp" />
+
+    <style name="CircleImage">
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

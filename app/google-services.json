@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "83149011128",
+    "project_id": "cityfixv2-4ab26",
+    "storage_bucket": "cityfixv2-4ab26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83149011128:android:a89e30b4bbb17dad945c4d",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "83149011128-t7n3f4ntg7sk7vt2t7hj0hftgj4dt4rh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.myapp",
+            "certificate_hash": "fa532d3fd4a43b7260284baa57ac1536a3aee4cb"
+          }
+        },
+        {
+          "client_id": "83149011128-o5cnc9cofpdeop9utaontp82l5efiq20.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVXRN_K-FJ4RCBCIPn5yVvsq7LN9d0TTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "83149011128-o5cnc9cofpdeop9utaontp82l5efiq20.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
