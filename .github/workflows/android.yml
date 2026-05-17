@@ -2,7 +2,9 @@ name: Android CI-CD CityFix
 
 on:
   push:
-    branches: [ "main", "master" ]
+    branches: [ "master" ]
+  pull_request:
+    branches: [ "master" ]
 
 jobs:
   build:
@@ -21,5 +23,11 @@ jobs:
       - name: Grant Execute Permission for Gradlew
         run: chmod +x gradlew
 
-      - name: Compile App Bundle (AAB)
-        run: ./gradlew bundleDebug
+      - name: Build App Bundle (AAB)
+        run: ./gradlew bundleRelease
+
+      - name: Upload App Bundle Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CityFix-Release-Bundle
+          path: app/build/outputs/bundle/release/app-release.aab
